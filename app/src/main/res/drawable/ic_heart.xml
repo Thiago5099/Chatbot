@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+
+    <!-- Círculo com gradiente azul ciano → verde teal -->
+    <path
+        android:pathData="M24,2A22,22 0,1 1,2 24,22,22 0,0 1,24 2Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="4"
+                android:startY="4"
+                android:endX="44"
+                android:endY="44">
+                <item android:offset="0" android:color="#00BCD4"/>
+                <item android:offset="1" android:color="#1DE9B6"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Coração branco -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M24,35 C24,35 11,27 11,19.5 C11,15.36 14.36,12 18.5,12 C20.86,12 22.96,13.12 24,14.84 C25.04,13.12 27.14,12 29.5,12 C33.64,12 37,15.36 37,19.5 C37,27 24,35 24,35Z"/>
+</vector>
